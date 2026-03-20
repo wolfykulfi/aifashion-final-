@@ -1,6 +1,6 @@
 // Google Cloud Vision API utility for object localization
 
-const GCLOUD_VISION_KEY = "AIzaSyAQk_SpzGLFI6qS0Q9fkBTsUnBMp30eHF0";
+const GCLOUD_VISION_KEY = import.meta.env.VITE_GCLOUD_VISION_KEY as string;
 
 export function fileToBase64(file: File): Promise<string> {
   return new Promise((resolve, reject) => {
